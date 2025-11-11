@@ -1,6 +1,6 @@
-# 🌍 AI-Driven Life Cycle Assessment (LCA) Tool for Mining & Metallurgy  
+# AI-Driven Life Cycle Assessment (LCA) Tool for Mining & Metallurgy  
 
-## 📌 Problem Statement  
+##  Problem Statement  
 Mining and metallurgy industries are resource-intensive and generate significant environmental impacts. Traditional **Life Cycle Assessment (LCA)** methods are manual, time-consuming, and complex.  
 
 Our solution leverages **AI and data-driven models** to:  
@@ -10,7 +10,7 @@ Our solution leverages **AI and data-driven models** to:
 
 ---
 
-## 🎯 Objectives  
+## Objectives  
 - Build an **AI-powered LCA tool** for mining and metallurgy.  
 - Assess **environmental, energy, and resource impacts** of mining activities.  
 - Provide **actionable insights** for sustainability and circularity.  
@@ -18,7 +18,7 @@ Our solution leverages **AI and data-driven models** to:
 
 ---
 
-## 🏗️ System Architecture  
+## System Architecture  
 ```mermaid
 flowchart TD
     A[Raw Mining Data] --> B[Preprocessing & Feature Engineering]
@@ -27,7 +27,7 @@ flowchart TD
     D --> E[Reports & Recommendations]
     E --> F[Stakeholders: Policy Makers, Mining Companies, Researchers]
 ```
-## ⚙️ Tech Stack  
+## Tech Stack  
 
 ### 🔹 Frontend  
 - **React.js** → Interactive web dashboard  
@@ -57,7 +57,7 @@ flowchart TD
 - **Matplotlib / Seaborn** → Data exploration & analysis  
 - **Postman** → API testing & documentation
    
-## 📊 Key Features  
+##  Key Features  
 
 -  **Data Input** → Upload mining process data (energy, water usage, emissions, ore type, production scale).  
 -  **AI-Powered Predictions** → Estimate carbon footprint, energy demand, and water usage using trained ML models.  
@@ -69,30 +69,30 @@ flowchart TD
 -  **Multilingual Support** → Accessible in multiple languages for wider adoption across regions.  
 
 
-## 🚀 Getting Started  
+##  Getting Started  
 
-### 1️⃣ Clone the repo  
+### 1️ Clone the repo  
 ```bash
 git clone https://github.com/ravindran-dev/mining-lca-ai.git
 cd mining-lca-ai
 ```
-### 2️⃣ Install dependencies
+### 2️ Install dependencies
 ```bash
 
 pip install -r requirements.txt
 cd frontend && npm install
 ```
-### 3️⃣ Run backend
+### 3️ Run backend
 ```bash
 
 python app.py
 ```
-### 4️⃣ Run frontend
+### 4️ Run frontend
 ```bash
 
 npm start
 ```
-### 📂 Repository Structure
+###  Repository Structure
 ```yaml
 
 mining-lca-ai/
@@ -112,14 +112,14 @@ mining-lca-ai/
 │── requirements.txt      # Python dependencies
 │── README.md             # Project README
 ```
-## 📈 Example Use Case
+## Example Use Case
 - 🟢 A copper mine uploads operational data → AI predicts CO₂ emissions, energy, water footprint.
 
 - 🟡 The mine is clustered with other high-emission mines → Recommendations for renewable energy adoption.
 
 - 🔵 The system generates a sustainability report for compliance and investors.
 
-## 📊 Evaluation
+##  Evaluation
 - Prediction Accuracy → Emission, energy, water usage forecasts
 
 - Clustering Effectiveness → Silhouette score, domain expert validation
@@ -128,7 +128,7 @@ mining-lca-ai/
 
 - User Adoption → Usability feedback from domain experts & controllers
 
-## 👥 Team Roles
+##  Team Roles
 - AI/ML Engineers → Model development & optimization
 
 - Frontend Developers → Dashboard UI/UX
@@ -137,14 +137,14 @@ mining-lca-ai/
 
 - Domain Experts (Mining/Metallurgy) → Validation & datasets
 
-## 🌱 Impact
+##  Impact
 - Supports sustainable mining policies
 
 - Reduces environmental footprint in metallurgy
 
 - Helps India achieve Net Zero & Circular Economy goals
 
-## 📜 License
+##  License
 This project is licensed under the MIT License – free to use and modify.
 
 ```pgsql
@@ -152,7 +152,7 @@ This project is licensed under the MIT License – free to use and modify.
 
 ---
 
-✅ This block is **one-shot complete**, fully GitHub-ready.  
+ This block is **one-shot complete**, fully GitHub-ready.  
 
 Do you also want me to **add shields.io badges** (Python version, React version, License, B
 ```
