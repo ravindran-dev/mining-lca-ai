@@ -129,11 +129,11 @@ mining-lca-ai/
 - User Adoption → Usability feedback from domain experts & controllers
 
 ##  Team Roles
-- AI/ML Engineers → Model development & optimization
+- AI/ML Engineers → Ravindran S and Padmavaibhav S and jeya Varshini 
 
-- Frontend Developers → Dashboard UI/UX
+- Frontend Developers → Thulasiram K 
 
-- Backend Engineers → APIs & integration
+- Backend Engineers → Vimal M
 
 - Domain Experts (Mining/Metallurgy) → Validation & datasets
 
@@ -147,12 +147,3 @@ mining-lca-ai/
 ##  License
 This project is licensed under the MIT License – free to use and modify.
 
-```pgsql
-
-
----
-
- This block is **one-shot complete**, fully GitHub-ready.  
-
-Do you also want me to **add shields.io badges** (Python version, React version, License, B
-```
